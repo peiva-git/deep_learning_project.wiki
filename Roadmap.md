@@ -1,6 +1,7 @@
 ## Introduzione
 
 [Modello di riferimento](https://keras.io/examples/vision/autoencoder/)
+
 [Guida di riferimento](https://blog.keras.io/building-autoencoders-in-keras.html)
 
 Nella guida vengono proposte diverse implementazioni di un sistema di image denoising basato su autoencoders.
@@ -18,7 +19,10 @@ La proposta di @FedericoCalandra è:
 introdotta)
 2. Addestriamo il modello VAE sempre con MNIST. Confrontiamo i risultati con il
 precedente
+
+***
 — fin qui abbiamo già il codice pronto —
+***
 3. Scegliamo dataset più interessante
 4. Valutiamo le performance dei due modelli con il nuovo dataset
 5. Implementiamo il modello CBDNet (si veda più sotto)
