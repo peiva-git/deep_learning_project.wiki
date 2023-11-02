@@ -29,6 +29,7 @@ precedente
 CBDNet è un modello del 2018 (fa uso di CNNs)
 NBNet è stato presentato nel 2021 e rappresenta lo stato dell'arte nell'ambito dell'image denoising (fa uso di SSA, non-local subspace attention module)
 
+Utile: [State-of-the-art models](https://paperswithcode.com/sota/image-denoising-on-sidd)
 
 ## La letteratura scientifica
 
