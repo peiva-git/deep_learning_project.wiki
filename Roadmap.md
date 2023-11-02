@@ -19,15 +19,16 @@ La proposta di @FedericoCalandra è:
 introdotta)
 2. Addestriamo il modello VAE sempre con MNIST. Confrontiamo i risultati con il
 precedente
+3. Ripetiamo i punti 1 e 2 con il dataset CIFAR10
+4. Importiamo il dataset Smartphone Image Denoising Dataset (SIDD)
+5. Valutiamo le performance dei due modelli con il nuovo dataset (probabilmente saranno pessime)
+6. Implementiamo e testiamo il modello [CBDNet](https://github.com/GuoShi28/CBDNet)
+7. Implementiamo e testiamo il modello [NBNet](https://github.com/MegEngine/NBNet)
+8. Confrontiamo i risultati
 
-***
-— fin qui abbiamo già il codice pronto —
-***
-3. Scegliamo dataset più interessante
-4. Valutiamo le performance dei due modelli con il nuovo dataset
-5. Implementiamo il modello CBDNet (si veda più sotto)
+CBDNet è un modello del 2018 (fa uso di CNNs)
+NBNet è stato presentato nel 2021 e rappresenta lo stato dell'arte nell'ambito dell'image denoising (fa uso di SSA, non-local subspace attention module)
 
-Potremmo inoltre immaginare di lavorare con diversi tipi di rumore/distorsioni.
 
 ## La letteratura scientifica
 
